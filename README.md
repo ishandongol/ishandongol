@@ -7,7 +7,7 @@
 
 - 🌟 My area of expertise is Typescript and Rust.
 
-[![My Skills](https://skillicons.dev/icons?i=ts,rust,flutter,react,nextjs,tailwindcss,python,kotlin,nodejs,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,rust,flutter,react,tailwindcss,python,nodejs,docker)](https://skillicons.dev)
 
 [https://transformer.ishandongol.com.np](https://transformer.ishandongol.com.np) | [https://ishandongol.com.np](https://ishandongol.com.np)
 
