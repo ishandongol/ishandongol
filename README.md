@@ -1,13 +1,13 @@
 ### Hi there 👋
 
 - 👨🏾‍💻 I am a professional web developer / software engineer.
-- 🎓 I am pursuing my Master's degree in Artificial Intelligence at Kathmandu University.
+- 🎓 I completed my Master's degree in Artificial Intelligence at Kathmandu University.
 
 ### Skills ⚡️
 
 - 🌟 My area of expertise is Typescript and Rust.
 
-[![My Skills](https://skillicons.dev/icons?i=ts,rust,flutter,react,tailwindcss,python,nodejs,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,rust,flutter,python,nodejs,react,docker)](https://skillicons.dev)
 
 [https://transformer.ishandongol.com.np](https://transformer.ishandongol.com.np) | [https://ishandongol.com.np](https://ishandongol.com.np)
 
