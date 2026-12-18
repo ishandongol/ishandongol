@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-8+ years shipping web, mobile and AI products. Now I write Rust, build AI agents and grade LLM-written code. M.Tech in AI.
+8+ years shipping web, mobile and AI products. Now I write **Rust**, build **AI agents** and **grade LLM-written code**. M.Tech in **AI**.
 
 ### Skills ⚡️
 
